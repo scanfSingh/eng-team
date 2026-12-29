@@ -1,0 +1,12 @@
+{
+  "name": "eng-team-marketplace",
+  "description": "Hosts the eng-team plugin.",
+  "owner": { "name": "eng-team" },
+  "plugins": [
+    {
+      "name": "eng-team",
+      "source": "./",
+      "description": "An autonomous engineering team run by one command."
+    }
+  ]
+}
