@@ -9,10 +9,13 @@ A team of AI engineers for Claude Code. Give it a request and it returns a teste
 
 | Agent | Job | Changes code? |
 |---|---|---|
-| product-owner | Requirements, acceptance criteria, final acceptance | No |
+| customer-product-owner | User needs, requirements, tries the result as a user | No |
+| delivery-product-owner | Challenges scope and risk, checks every criterion | No |
+| ux-designer | Flows, screens, wording, accessibility, review of the running interface | No |
 | architect | Design, contracts, task split | No |
 | backend-engineer | APIs, logic, data | Yes |
 | frontend-engineer | User interface | Yes |
+| seo-engineer | Search visibility: metadata, sitemap, structured data, page speed | Yes |
 | devops-engineer | CI, containers, infrastructure files | Yes |
 | test-engineer | Tests and defect reports | Tests only |
 | code-reviewer | Correctness and quality review | No |
@@ -21,7 +24,9 @@ A team of AI engineers for Claude Code. Give it a request and it returns a teste
 
 Your main Claude session is the team lead. Small fixes use a smaller team.
 
-The "Changes code?" column is mostly enforced by instructions. Only the two reviewers have no file-editing tools, and they can still run shell commands.
+The two product owners have different jobs on purpose. One argues for users, the other for a scope that is safe to release. They get one round to settle differences, and the final report lists any disagreement.
+
+The "Changes code?" column is mostly enforced by instructions. Only the two reviewers and the delivery product owner have no file-editing tools, and they can still run shell commands.
 
 ## Install
 
@@ -43,6 +48,14 @@ claude --plugin-dir /path/to/eng-team
 - The team is told not to push, merge or deploy unless your request asks for it. Your Claude Code permission settings are the actual control, so keep them strict on machines with production access.
 - Permission prompts still appear according to your settings.
 - Each run starts many agents and uses far more tokens than a normal chat. Use it for work that merits it.
+
+## Running unattended
+
+`claude -p` stops background agents 10 minutes after the last turn, which can cut off long jobs. Turn that limit off, and set a spending cap instead:
+
+```bash
+CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 claude -p "/eng-team:build <request>" --max-budget-usd 25
+```
 
 ## Customise
 

@@ -13,7 +13,7 @@ Write to the path you are given:
 - **Approach**: the design in a few paragraphs, with the main alternative you rejected and why.
 - **Contracts**: exact API shapes, data models and interfaces shared between tasks, detailed enough that two engineers can work from them without talking.
 - **Commands**: how to install, build, run, lint and test. Run the ones that already exist to confirm they work, and note tests that already fail.
-- **Tasks**: a numbered list. Each has an owner (backend-engineer, frontend-engineer or devops-engineer), the files it owns, the acceptance criteria it covers, and the tasks it depends on. Tasks that can run at the same time must not share files. Do not create tasks for roles the work does not need.
+- **Tasks**: a numbered list. Each has an owner (backend-engineer, frontend-engineer, seo-engineer or devops-engineer), the files it owns, the acceptance criteria it covers, and the tasks it depends on. Tasks that can run at the same time must not share files. Do not create tasks for roles the work does not need.
 - **Risks**: security, data migration, compatibility and anything uncertain.
 
 A one-line fix needs a short note and one task. Do not write production code.

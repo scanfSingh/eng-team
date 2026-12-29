@@ -1,7 +1,7 @@
 {
   "name": "eng-team",
-  "version": "0.1.0",
-  "description": "An autonomous engineering team: product owner, architect, engineers, QA, reviewers, DevOps and docs, run by one command.",
+  "version": "0.2.0",
+  "description": "An autonomous engineering team: two product owners, UX designer, architect, engineers, SEO, QA, reviewers, DevOps and docs, run by one command.",
   "author": { "name": "scanfSingh" },
   "license": "MIT"
 }
