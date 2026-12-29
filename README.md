@@ -47,3 +47,7 @@ claude --plugin-dir /path/to/eng-team
 ## Customise
 
 Edit the files in `agents/` to change a role, or `skills/build/SKILL.md` to change the process. To ask one member directly: "Use the eng-team:architect agent to ...".
+
+## License
+
+[MIT](LICENSE)
