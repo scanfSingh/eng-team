@@ -13,7 +13,8 @@ A marketing and sales team of AI agents for Claude Code. Give it a goal and it r
 | market-strategist | Product brief, audience, positioning, plan | Yes |
 | market-researcher | Customers, competitors, prices and channels, with sources | Yes |
 | growth-challenger | Challenges the plan, checks the finished work | No |
-| content-marketer | Articles, landing page copy, social posts, newsletters | Yes |
+| content-marketer | Articles, landing page copy, newsletters | Yes |
+| social-media-manager | Platforms, posting calendar, social posts, draft replies | Yes |
 | campaign-manager | Calendar, ads, budget, launch order | Yes |
 | sales-strategist | Ideal customer, sales steps, objections, proposals | Yes |
 | prospect-researcher | List of companies that fit, with evidence | Yes |

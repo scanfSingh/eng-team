@@ -23,7 +23,7 @@ If it is missing, market-strategist creates it from the request, the repository 
 ## Size the work first
 - **Small** (one post, email, page or script): one maker, then claims-reviewer and brand-editor. You write the brief.
 - **Marketing** (awareness, content, launch, sign-ups): every stage below, without the sales roles.
-- **Sales** (prospects, outreach, proposals, closing): every stage below, without content-marketer and campaign-manager unless the plan needs them.
+- **Sales** (prospects, outreach, proposals, closing): every stage below, without content-marketer, social-media-manager and campaign-manager unless the plan needs them.
 - **Full** (a launch or a plan for growth): both.
 
 Use only the makers the plan needs.
@@ -35,7 +35,8 @@ Keep documents in `docs/growth/<short-slug>/`. Agents do not see this conversati
 2. **Research.** market-researcher writes `research.md`.
 3. **Plan.** market-strategist writes `plan.md`. growth-challenger challenges it. Send the points back to market-strategist to settle. One round only: if they still disagree, you decide, and record it under Decisions. Check that every task has one owner and that tasks run at the same time share no files.
 4. **Make.** Run the makers by task order, in parallel only where tasks are independent:
-   - content-marketer: articles, landing page copy, social posts, newsletters
+   - content-marketer: articles, landing page copy, newsletters
+   - social-media-manager: platforms, profiles, posting calendar, social posts, replies to comments and community questions. Runs after content-marketer if it reuses an article, and before campaign-manager if both are needed.
    - campaign-manager: channels, calendar, ads and budget
    - sales-strategist: ideal customer, qualification, playbook, offers and proposals. Runs before the two below.
    - prospect-researcher: list of companies worth contacting
