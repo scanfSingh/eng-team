@@ -1,12 +1,17 @@
 {
   "name": "eng-team-marketplace",
-  "description": "Hosts the eng-team plugin.",
+  "description": "Hosts the eng-team and growth-team plugins.",
   "owner": { "name": "eng-team" },
   "plugins": [
     {
       "name": "eng-team",
       "source": "./",
       "description": "An autonomous engineering team run by one command."
+    },
+    {
+      "name": "growth-team",
+      "source": "./plugins/growth-team",
+      "description": "An autonomous marketing and sales team run by one command."
     }
   ]
 }

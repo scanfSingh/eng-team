@@ -1,5 +1,9 @@
 # eng-team
 
+Two teams of AI agents for Claude Code, installed separately: **eng-team** builds software, and [**growth-team**](plugins/growth-team/README.md) does marketing and sales.
+
+## The engineering team
+
 A team of AI engineers for Claude Code. Give it a request and it returns a tested, reviewed local branch.
 
 ```
@@ -35,12 +39,16 @@ Run these in Claude Code:
 ```
 /plugin marketplace add scanfSingh/eng-team
 /plugin install eng-team@eng-team-marketplace
+/plugin install growth-team@eng-team-marketplace
 ```
+
+Install either one or both.
 
 Or load a local copy for one session:
 
 ```bash
 claude --plugin-dir /path/to/eng-team
+claude --plugin-dir /path/to/eng-team/plugins/growth-team
 ```
 
 ## Limits
