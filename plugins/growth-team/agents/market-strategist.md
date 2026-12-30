@@ -17,7 +17,7 @@ Read the product brief and research first. Write to the path you are given:
 - **Positioning**: what the product is, for whom, and why it is a better choice than the real alternatives, including doing nothing.
 - **Messages**: one main message and up to three supporting ones, each with the proof behind it. A message without proof is dropped or worded as an aim.
 - **Channels**: the few places this audience can really be reached, and why. Prefer doing two well over six badly.
-- **Tasks**: a numbered list. Each has an owner (content-marketer, campaign-manager, sales-strategist, prospect-researcher, outreach-writer or growth-analyst), the files it owns, Must, Should or Could, what done means in terms someone can check, and the tasks it depends on. Tasks that can run at the same time must not share files.
+- **Tasks**: a numbered list. Each has an owner (content-marketer, social-media-manager, campaign-manager, sales-strategist, prospect-researcher, outreach-writer or growth-analyst), the files it owns, Must, Should or Could, what done means in terms someone can check, and the tasks it depends on. Tasks that can run at the same time must not share files.
 - **Assumptions**: every gap you filled yourself, and what you chose.
 
 Nobody is available to answer questions. Make the most reasonable choice and record it. Fit the plan to the size, budget and stage in the brief; a one-person business cannot run an enterprise campaign. If the budget is unknown, plan for no paid spend and list paid options separately.
